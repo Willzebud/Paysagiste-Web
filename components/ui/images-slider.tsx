@@ -40,6 +40,9 @@ export const ImagesSlider = ({
   // Pré-chargement des images
   useEffect(() => {
     if (images.length === 0) {
+      // Comportement existant conservé tel quel lors de la migration Next 16 :
+      // règle introduite par eslint-plugin-react-hooks 7, sans impact fonctionnel ici.
+      // eslint-disable-next-line react-hooks/set-state-in-effect
       setLoadedImages([]);
       return;
     }
