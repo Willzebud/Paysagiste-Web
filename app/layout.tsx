@@ -15,6 +15,8 @@ const AnekTelugu = Anek_Telugu({
 export const metadata: Metadata = {
   title: "Entreprise Éclaircie Paysagiste",
   description: "Site web paysagiste de l'entreprise Éclaircie",
+  // URL canonique de l'accueil ; chaque page peut la redéfinir (ex. /mentions-legales).
+  alternates: { canonical: "https://www.eclairciepaysages.fr/" },
 };
 
 export default function RootLayout({
@@ -23,7 +25,6 @@ export default function RootLayout({
   return (
     <html lang="fr" className={cn("h-full", storyScript.variable)}>
       <head>
-        <link rel="canonical" href="https://www.eclairciepaysages.fr/" />
         <link rel="icon" href="/logo.png" />
         <link rel="apple-touch-icon" href="/logo.png" />
         <link
