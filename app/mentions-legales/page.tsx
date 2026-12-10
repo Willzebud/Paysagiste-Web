@@ -6,6 +6,7 @@ export const metadata: Metadata = {
   description:
     "Mentions légales et informations relatives à l'éditeur du site eclairciepaysages.fr, à l'hébergement, et aux contacts.",
   robots: { index: true, follow: true },
+  alternates: { canonical: "https://www.eclairciepaysages.fr/mentions-legales" },
 };
 
 export default function MentionsLegalesPage() {
